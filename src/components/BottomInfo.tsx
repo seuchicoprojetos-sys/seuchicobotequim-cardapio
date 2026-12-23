@@ -104,6 +104,13 @@ export default function BottomInfo() {
                 <span className="text-botequim-muted text-xs font-medium">/ {t.perPerson}</span>
               </span>
             </div>
+            <div className="flex items-center justify-between border-b border-dashed border-[#D1D1D1] pb-2">
+              <span className="text-botequim-text font-medium text-sm">{t.weekendDays}</span>
+              <span className="text-botequim-text font-bold text-lg">
+                {t.couvertWeekend}{" "}
+                <span className="text-botequim-muted text-xs font-medium">/ {t.perPerson}</span>
+              </span>
+            </div>
             <div className="flex items-center justify-between">
               <span className="text-botequim-text font-medium text-sm flex items-center gap-1.5">
                 <span className="w-1.5 h-1.5 rounded-full bg-botequim-primary"></span>

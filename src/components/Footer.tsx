@@ -22,7 +22,17 @@ export default function Footer() {
           <p className="text-botequim-muted text-xs flex items-center justify-center gap-1.5 font-medium font-body">
             © {year} Seu Chico Botequim. {t.footerRights}
           </p>
-
+          <p className="text-botequim-muted text-xs flex items-center justify-center gap-1 font-medium font-body">
+            {t.developedBy}{" "}
+            <a
+              href="https://www.n8flow.com.br/?utm_source=cardapio-seuchico&utm_medium=referral&utm_campaign=footer"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="font-semibold text-botequim-secondary hover:text-botequim-primary underline underline-offset-2 transition-colors"
+            >
+              N8FLOW TECNOLOGIA
+            </a>
+          </p>
         </div>
       </div>
     </footer>
